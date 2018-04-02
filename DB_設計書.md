@@ -44,6 +44,8 @@ ID : id int pk/autoincreament;
 
 写真 : photo longtext;  
 
+説明 : description longtext not null; 
+
 ******************************************************  
 
 ポジションテーブル positions  
