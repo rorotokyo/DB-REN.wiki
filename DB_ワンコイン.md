@@ -62,7 +62,7 @@
 
 作成時間:created_at timestamp;
 
-メニュー内容:order_menu varchar(255) not null;
+メニュー内容:menu_id varchar(255) fk(menus's id) not null;
 
 データ削除:deleted_at timestamp;
 
