@@ -76,7 +76,7 @@
 
 写真：menu_photo longtext not null;
 
-値段：menu_price varchar(255) not null;
+値段：menu_price int not null;
 
 メニュー紹介：menu_content longtext not null;
 
